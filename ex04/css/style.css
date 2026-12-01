@@ -1,0 +1,38 @@
+body {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    font-family:'Times New Roman', sans-serif;    
+}
+h1 {
+    text-align:center;
+    color:#1565c0;
+    text-transform:uppercase;    
+    font-size: 26px;
+}
+h1 span {
+    display:block;
+    font-size: 0.7em;
+}
+.anh-banner {
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:8px;
+    margin: 16px 0;
+}
+.tieu-de-phu {
+    background-color:#1565c0;
+    color:#ffffff;
+    text-align:right;
+    padding: 8px 12px;
+}
+p.doan::first-letter {
+    color:#c62828;
+    font-size: 3rem;
+    float: left;
+    line-height: 0.85;
+    padding: 0.1rem 0.35rem 0 0;
+    font-weight: bold;
+}
