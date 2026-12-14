@@ -1,0 +1,44 @@
+# Bài 08: Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?”
+
+Trang cổng thông tin nhiều chuyên mục được xây dựng bằng **HTML5 ngữ nghĩa** và **CSS thuần**, nằm trong học phần **CSE122**.
+
+## 1. Cấu trúc thư mục
+
+```text
+cse122-<ma-sinh-vien>/
+└── ex08/
+    ├── index.html
+    ├── README.md
+    ├── css/
+    │   └── style.css
+    └── images/
+        ├── traucau.jpg
+        ├── comtrua.jpg
+        ├── Suc_khoe_03.jpg
+        ├── nosmoke.jpg
+        ├── Am_thuc.jpg
+        ├── nhac_thieu_nhi.jpg
+        └── Nhac_dan_ca.jpg
+```
+
+## 2. Trọng tâm kỹ thuật & Tính năng
+
+- **HTML5 ngữ nghĩa:** Sử dụng chuẩn các thẻ `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`.
+- **Bố cục 2 cột (CSS Grid):** Phân chia thanh menu dọc bên trái cố định `210px` và vùng nội dung chính linh hoạt `1fr`.
+- **Liên kết neo nội bộ & Cuộn mượt:**
+  - Menu bên trái liên kết trực tiếp tới từng chuyên mục (`#tinh-yeu`, `#suc-khoe`, `#du-lich`, `#am-thuc`, `#am-nhac`).
+  - Liên kết **Về đầu trang** (`#top`) ở cuối mỗi chuyên mục.
+  - Áp dụng `scroll-behavior: smooth` cho hiệu ứng cuộn trang mượt mà.
+- **Hiển thị bài viết (Flexbox):** Mỗi bài viết gồm tiêu đề, đoạn tóm tắt bên trái và ảnh minh họa kích thước `140px` bên phải, phân tách rõ ràng giữa các mục.
+
+## 3. Hướng dẫn chạy
+
+1. Tải hoặc clone repository về máy tính.
+2. Mở thư mục `ex08/`.
+3. Nhấn đúp vào tệp `index.html` (hoặc dùng tiện ích **Live Server** trên VS Code) để xem trên trình duyệt.
+
+## 4. Thông tin sinh viên
+
+- **Họ và tên:** `<Nhập họ tên của bạn>`
+- **Mã sinh viên:** `<Nhập mã sinh viên>`
+- **Lớp:** `<Nhập lớp>`
