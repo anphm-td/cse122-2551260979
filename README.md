@@ -16,16 +16,14 @@ Repository lưu trữ các bài thực hành môn **CSE122 — Thiết kế Web*
 | `ex06/` | 8 món ngon Hà Nội | HTML5, CSS3 |
 | `ex07/` | Trang khuyến mãi dầu gội Double Rich | HTML5, CSS3 |
 | `ex08/` | Ai? Cái gì? Ở đâu? ... | HTML5, CSS3 |
+| `ex09/` | Hồ sơ cá nhân | HTML5, CSS3 |
 | `ex25/` | CSE.TLU Travel — Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 |
 
 ### Cấu trúc thư mục
 
 ```text
 cse122-2551260979/
-├── docs/
-│   └── screenshots/
-│       └── ex25-preview.png
-├── ex01/ ... ex08/
+├── ex01/ ... ex09/
 ├── ex25/
 │   ├── index.html
 │   ├── css/
