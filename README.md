@@ -38,12 +38,6 @@ cse122-2551260979/
 └── README.md
 ```
 
-## Screenshots
-
-Giao diện **Bài 25 — Trang du lịch với Navbar & Grid** (Bootstrap 6, màn hình 1280px):
-
-![Giao diện Bài 25 - CSE.TLU Travel](docs/screenshots/ex25-preview.png)
-
 ## Installation
 
 1. Clone repository về máy:
