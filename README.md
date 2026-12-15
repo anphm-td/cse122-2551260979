@@ -23,7 +23,7 @@ Repository lưu trữ các bài thực hành môn **CSE122 — Thiết kế Web*
 
 ```text
 cse122-2551260979/
-├── ex01/ ... ex09/
+├── ex01/ ... ex10/
 ├── ex25/
 │   ├── index.html
 │   ├── css/
