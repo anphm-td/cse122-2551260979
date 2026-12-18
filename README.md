@@ -17,13 +17,15 @@ Repository lưu trữ các bài thực hành môn **CSE122 — Thiết kế Web*
 | `ex07/` | Trang khuyến mãi dầu gội Double Rich | HTML5, CSS3 |
 | `ex08/` | Ai? Cái gì? Ở đâu? ... | HTML5, CSS3 |
 | `ex09/` | Hồ sơ cá nhân | HTML5, CSS3 |
+| `ex10/` | Liên hệ với chúng tôi | HTML5, CSS3 |
+| `ex11/` | Thư viện ảnh danh thắng Việt Nam | HTML5, CSS3 |
 | `ex25/` | CSE.TLU Travel — Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 |
 
 ### Cấu trúc thư mục
 
 ```text
 cse122-2551260979/
-├── ex01/ ... ex10/
+├── ex01/ ... ex11/
 ├── ex25/
 │   ├── index.html
 │   ├── css/
