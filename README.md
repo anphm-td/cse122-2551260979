@@ -21,6 +21,7 @@ Repository lưu trữ các bài thực hành môn **CSE122 — Thiết kế Web*
 | `ex11/` | Thư viện ảnh danh thắng Việt Nam | HTML5, CSS3 |
 | `ex25/` | CSE.TLU Travel — Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 |
 | `ex27/` | Danh lam thắng cảnh — Card, Dialog & Accordion | HTML5, CSS3, Bootstrap 6 |
+| `ex28/` | Khám phá điểm đến — Carousel & Tabs | HTML5, CSS3, Bootstrap 6 |
 
 ### Cấu trúc thư mục
 
@@ -43,6 +44,14 @@ cse122-2551260979/
 │       ├── 2-son-doong.jpg
 │       ├── 5-mekong.jpg
 │       └── 6-phong-nha.jpg
+├── ex28/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       └── 3-thac-ban-gioc.jpg
 ├── .gitignore
 └── README.md
 ```
