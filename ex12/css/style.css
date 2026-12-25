@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #f4f6f9;
+  background-image: url("../images/Nen.gif");
+  background-repeat: repeat;
+}
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  background-color: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+  padding: 24px;
+  text-align: center;
+}
+
+/* Khung tờ lịch bloc */
+.to-lich {
+  width: 210px;
+  margin: 0 auto;
+  padding: 16px 12px 18px;
+  background-color: #FFFFFF;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.to-lich .nam {
+  color: #C62828;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.to-lich .thang {
+  color: #1565C0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.to-lich .ngay {
+  color: #C62828;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 4px 0;
+}
+
+.to-lich .thu {
+  color: #1565C0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Dòng lời chào */
+.chao {
+  color: #C62828;
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 600;
+  margin: 16px 0;
+}
+
+/* Biểu mẫu tra cứu */
+#form-lich {
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+  padding: 12px 10px;
+  background-color: #FFFFFF;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.nhom-nhap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.nhom-nhap label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.nhom-nhap input {
+  width: 60px;
+  padding: 6px 4px;
+  border: 1px solid #90caf9;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 14px;
+  outline: none;
+}
+
+#nhap-nam {
+  width: 76px;
+}
+
+.nhom-nhap input:focus {
+  border-color: #1565C0;
+  box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.15);
+}
+
+.nut-in {
+  padding: 8px 14px;
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1.2;
+  transition: background-color 0.2s ease;
+}
+
+.nut-in:hover {
+  background-color: #0d47a1;
+}
+
+.nut-in:active {
+  transform: translateY(1px);
+}
+
+.thong-bao-loi {
+  min-height: 18px;
+  margin-top: 8px;
+  color: #C62828;
+  font-size: 13px;
+}
