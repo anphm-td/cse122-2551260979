@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background-color: #fffbf2;
+  color: #222222;
+  line-height: 1.65;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 20px;
+}
+
+/* Khung 2 cột ảnh trái - chữ phải */
+.bai-viet {
+  width: 880px;
+  max-width: 100%;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+/* Ảnh đồi cát */
+.bai-viet img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Tiêu đề vàng đồng đổ bóng kép */
+.bai-viet h1 {
+  color: #C9A227;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 16px;
+  text-shadow: 1px 1px 0 #fff, 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Khung nội dung viền nét đứt */
+.noi-dung {
+  border: 2px dashed #E07B00;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #fffdf9;
+}
+
+.noi-dung p {
+  font-size: 15px;
+  text-align: justify;
+  margin-bottom: 14px;
+}
+
+.noi-dung p:last-child {
+  margin-bottom: 0;
+}
+
+/* Từ khóa địa danh nổi bật */
+.nhan-do {
+  color: #C62828;
+  font-weight: 700;
+}
+
+@media (max-width: 720px) {
+  .bai-viet {
+    grid-template-columns: 1fr;
+  }
+}
