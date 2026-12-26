@@ -22,6 +22,7 @@ Repository lưu trữ các bài thực hành môn **CSE122 — Thiết kế Web*
 | `ex13/` | Đồng hồ số điện tử thời gian thực | HTML5, CSS3 |
 | `ex14/` | Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” | HTML5, CSS3 |
 | `ex11/` | Thư viện ảnh danh thắng Việt Nam | HTML5, CSS3 |
+| `ex15/` |  Ứng dụng Máy tính bỏ túi đơn giản | HTML5, CSS3 |
 | `ex25/` | CSE.TLU Travel — Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 |
 | `ex27/` | Danh lam thắng cảnh — Card, Dialog & Accordion | HTML5, CSS3, Bootstrap 6 |
 | `ex28/` | Khám phá điểm đến — Carousel & Tabs | HTML5, CSS3, Bootstrap 6 |
@@ -30,7 +31,7 @@ Repository lưu trữ các bài thực hành môn **CSE122 — Thiết kế Web*
 
 ```text
 cse122-2551260979/
-├── ex01/ ... ex14/
+├── ex01/ ... ex15/
 ├── ex25/
 │   ├── index.html
 │   ├── css/
