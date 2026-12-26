@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background-color: #fff7ed;
+  color: #1f2937;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+/* Khung biểu mẫu */
+.the-dk {
+  width: 560px;
+  max-width: 100%;
+  background-color: #FFFFFF;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  padding: 28px 30px;
+  box-shadow: 0 12px 28px rgba(194, 65, 12, 0.08);
+}
+
+.the-dk h1 {
+  color: #c2410c;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.mo-ta {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.nhom-truong {
+  margin-bottom: 16px;
+}
+
+.nhom-truong label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.nhom-truong input {
+  width: 100%;
+  padding: 11px 14px;
+  font-size: 15px;
+  color: #111827;
+  background-color: #ffffff;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nhom-truong input:focus {
+  border-color: #c2410c;
+  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.12);
+}
+
+/* Trạng thái lỗi */
+input.loi {
+  border: 2px solid #dc2626;
+  background-color: #fef2f2;
+}
+
+input.loi:focus {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.14);
+}
+
+/* Trạng thái hợp lệ */
+input.ok {
+  border: 2px solid #16a34a;
+  background-color: #ffffff;
+}
+
+input.ok:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.14);
+}
+
+/* Dòng thông báo dưới từng ô */
+.tb {
+  min-height: 20px;
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.tb.loi {
+  color: #dc2626;
+}
+
+.tb.ok {
+  color: #16a34a;
+}
+
+/* Nút Đăng ký */
+.the-dk button[type="submit"] {
+  width: 100%;
+  padding: 13px 16px;
+  margin-top: 8px;
+  background-color: #c2410c;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.08s ease;
+}
+
+.the-dk button[type="submit"]:hover {
+  background-color: #9a3412;
+}
+
+.the-dk button[type="submit"]:active {
+  transform: translateY(1px);
+}
+
+.ket-qua-gui {
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  min-height: 20px;
+}
+
+.ket-qua-gui.thanh-cong {
+  color: #16a34a;
+  background-color: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
