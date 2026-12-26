@@ -18,11 +18,12 @@ Repository lưu trữ các bài thực hành môn **CSE122 — Thiết kế Web*
 | `ex08/` | Ai? Cái gì? Ở đâu? ... | HTML5, CSS3 |
 | `ex09/` | Hồ sơ cá nhân | HTML5, CSS3 |
 | `ex10/` | Liên hệ với chúng tôi | HTML5, CSS3 |
+| `ex11/` | Thư viện ảnh danh thắng Việt Nam | HTML5, CSS3 |
 | `ex12/` | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm | HTML5, CSS3 |
 | `ex13/` | Đồng hồ số điện tử thời gian thực | HTML5, CSS3 |
 | `ex14/` | Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” | HTML5, CSS3 |
-| `ex11/` | Thư viện ảnh danh thắng Việt Nam | HTML5, CSS3 |
 | `ex15/` |  Ứng dụng Máy tính bỏ túi đơn giản | HTML5, CSS3 |
+| `ex18/` | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | HTML5, CSS3 |
 | `ex25/` | CSE.TLU Travel — Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 |
 | `ex27/` | Danh lam thắng cảnh — Card, Dialog & Accordion | HTML5, CSS3, Bootstrap 6 |
 | `ex28/` | Khám phá điểm đến — Carousel & Tabs | HTML5, CSS3, Bootstrap 6 |
