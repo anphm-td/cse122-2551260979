@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fafafa;
+  color: #222222;
+  line-height: 1.65;
+  padding: 28px 20px;
+}
+
+.khung-bai {
+  max-width: 860px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 28px 32px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Tiêu đề chính 2 dòng */
+h1 {
+  color: #E65100;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 18px;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+/* Khung bài báo 2 cột */
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.cot-bai p {
+  text-align: justify;
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.cot-bai p:last-child {
+  margin-bottom: 0;
+}
+
+/* Drop Cap chỉ áp dụng cho đoạn văn đầu tiên */
+.cot-bai p:first-of-type::first-letter {
+  color: #E65100;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 0.85;
+  float: left;
+  padding: 4px 8px 0 0;
+}
+
+.anh-minh-hoa img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Hộp phụ Hương vị miền Nam */
+.hop-phu {
+  border: 2px solid #2E7D32;
+  background-color: #f4fbf4;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-top: 20px;
+}
+
+.hop-phu h2 {
+  color: #2E7D32;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Danh sách 7 món chia 2 cột */
+.hop-phu ul {
+  columns: 2;
+  column-gap: 32px;
+  padding-left: 20px;
+}
+
+.hop-phu li {
+  margin-bottom: 6px;
+  break-inside: avoid;
+}
+
+@media (max-width: 680px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+
+  .hop-phu ul {
+    columns: 1;
+  }
+}
