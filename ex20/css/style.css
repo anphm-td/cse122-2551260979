@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background-color: #0f1419;
+  color: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 20px;
+}
+
+.svg-bo-loc {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.phong-thi-nghiem {
+  width: 100%;
+  max-width: 780px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+/* Khung trưng bày ảnh */
+.khung-anh {
+  width: 100%;
+  max-width: 440px;
+  background-color: #1c2226;
+  border-radius: 12px;
+  padding: 28px 24px 24px;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.vung-anh {
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+#anh-mau {
+  max-width: 100%;
+  max-height: 240px;
+  display: block;
+  transition: filter 0.35s ease, transform 0.35s ease;
+}
+
+/* Chữ ánh kim chuyển sắc */
+.chu-nghe-thuat {
+  font-size: 30px;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  background: linear-gradient(90deg, #b8860b 0%, #ffe066 45%, #f59e0b 75%, #fff3b0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Thanh điều khiển 13 nút hiệu ứng */
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nut {
+  background-color: #21282e;
+  color: #e5e7eb;
+  border: 1px solid #353f47;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+}
+
+.nut:hover {
+  background-color: #2c353d;
+  border-color: #4b5762;
+}
+
+.nut:active {
+  transform: translateY(1px);
+}
+
+.nut.active {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: #ffffff;
+}
+
+/* 13 hiệu ứng CSS3 Filter, Transform & SVG Filter */
+.ef-gray {
+  filter: grayscale(1);
+}
+
+.ef-xray {
+  filter: invert(1) grayscale(1);
+}
+
+.ef-invert {
+  filter: invert(1);
+}
+
+.ef-fliph {
+  transform: scaleX(-1);
+}
+
+.ef-flipv {
+  transform: scaleY(-1);
+}
+
+.ef-glow {
+  filter: drop-shadow(0 0 14px #ffd700);
+}
+
+.ef-shadow {
+  filter: drop-shadow(5px 5px 8px rgba(0, 0, 0, 0.75));
+}
+
+.ef-bold-shadow {
+  filter: drop-shadow(7px 7px 0 #000000);
+}
+
+.ef-drop-shadow {
+  filter: drop-shadow(14px 14px 10px rgba(0, 0, 0, 0.85));
+}
+
+.ef-blur {
+  filter: blur(3px);
+}
+
+.ef-wave {
+  filter: url(#song);
+  transform: skewX(6deg);
+}
+
+.ef-mask {
+  filter: contrast(1.8) brightness(0.85);
+}
+
+.ef-alpha {
+  filter: opacity(0.4);
+}
