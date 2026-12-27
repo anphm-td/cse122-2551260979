@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 20 - Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Bộ lọc SVG dùng cho hiệu ứng Wave (không dùng display: none để tránh lỗi trên trình duyệt) -->
+  <svg class="svg-bo-loc" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="song">
+        <feTurbulence type="turbulence" baseFrequency="0.02 0.08" numOctaves="2" result="nhieu" />
+        <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="12" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <main class="phong-thi-nghiem">
+    <!-- Khung trưng bày ảnh -->
+    <section class="khung-anh">
+      <div class="vung-anh">
+        <img src="images/hoahong.gif" alt="Hoa hồng" id="anh-mau" class="ef-gray">
+      </div>
+      <p class="chu-nghe-thuat">Special For You</p>
+    </section>
+
+    <!-- Thanh điều khiển 13 hiệu ứng -->
+    <div class="thanh-nut" id="thanh-nut" role="group" aria-label="Chọn hiệu ứng ảnh">
+      <button type="button" class="nut active" data-hieu-ung="ef-gray">Gray</button>
+      <button type="button" class="nut" data-hieu-ung="ef-xray">Xray</button>
+      <button type="button" class="nut" data-hieu-ung="ef-invert">Invert</button>
+      <button type="button" class="nut" data-hieu-ung="ef-fliph">FlipH</button>
+      <button type="button" class="nut" data-hieu-ung="ef-flipv">FlipV</button>
+      <button type="button" class="nut" data-hieu-ung="ef-glow">Glow</button>
+      <button type="button" class="nut" data-hieu-ung="ef-shadow">Shadow</button>
+      <button type="button" class="nut" data-hieu-ung="ef-bold-shadow">Bold Shadow</button>
+      <button type="button" class="nut" data-hieu-ung="ef-drop-shadow">DropShadow</button>
+      <button type="button" class="nut" data-hieu-ung="ef-blur">Blur</button>
+      <button type="button" class="nut" data-hieu-ung="ef-wave">Wave</button>
+      <button type="button" class="nut" data-hieu-ung="ef-mask">Mask</button>
+      <button type="button" class="nut" data-hieu-ung="ef-alpha">Alpha</button>
+    </div>
+  </main>
+
+  <script>
+    const anhMau = document.getElementById("anh-mau");
+    const thanhNut = document.getElementById("thanh-nut");
+    const tatCaNut = thanhNut.querySelectorAll(".nut");
+
+    thanhNut.addEventListener("click", function (event) {
+      const nut = event.target.closest(".nut");
+      if (!nut) return;
+
+      tatCaNut.forEach(function (btn) {
+        btn.classList.remove("active");
+      });
+      nut.classList.add("active");
+
+      anhMau.className = nut.dataset.hieuUng;
+    });
+  </script>
+</body>
+</html>
