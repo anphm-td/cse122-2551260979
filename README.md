@@ -29,6 +29,7 @@ Repository lưu trữ các bài thực hành môn **CSE122 — Thiết kế Web*
 | `ex21/` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | HTML5, CSS3 |
 | `ex22/` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | HTML5, CSS3, JavaScript |
 | `ex23/` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | HTML5, CSS3 |
+| `ex24/` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | HTML5, CSS3 |
 | `ex25/` | CSE.TLU Travel — Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 |
 | `ex27/` | Danh lam thắng cảnh — Card, Dialog & Accordion | HTML5, CSS3, Bootstrap 6 |
 | `ex28/` | Khám phá điểm đến — Carousel & Tabs | HTML5, CSS3, Bootstrap 6 |
