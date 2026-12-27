@@ -25,6 +25,7 @@ Repository lưu trữ các bài thực hành môn **CSE122 — Thiết kế Web*
 | `ex15/` |  Ứng dụng Máy tính bỏ túi đơn giản | HTML5, CSS3 |
 | `ex18/` | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | HTML5, CSS3 |
 | `ex19/` | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | HTML5, CSS3 |
+| `ex20/` | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | HTML5, CSS3, SVG, JavaScript |
 | `ex25/` | CSE.TLU Travel — Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 |
 | `ex27/` | Danh lam thắng cảnh — Card, Dialog & Accordion | HTML5, CSS3, Bootstrap 6 |
 | `ex28/` | Khám phá điểm đến — Carousel & Tabs | HTML5, CSS3, Bootstrap 6 |
