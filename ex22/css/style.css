@@ -1,0 +1,132 @@
+/* Hệ thống biến màu chế độ Sáng */
+:root {
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+}
+
+/* Ghi đè biến màu cho chế độ Tối */
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background-color: var(--nen);
+  color: var(--chu);
+  line-height: 1.6;
+  padding: 32px 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.khung-chinh {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+/* Thanh đầu trang */
+.thanh-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.thanh-dau h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--chu);
+  transition: color 0.3s ease;
+}
+
+/* Nút gạt (Toggle Switch) */
+.cong-gat {
+  position: relative;
+  width: 64px;
+  height: 32px;
+  border: none;
+  border-radius: 999px;
+  background-color: #cbd5e1;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.3s ease;
+}
+
+.cong-gat::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+body.toi .cong-gat {
+  background-color: var(--nhan);
+}
+
+body.toi .cong-gat::after {
+  transform: translateX(32px);
+}
+
+/* Danh sách thẻ nội dung */
+.danh-sach-the {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.the {
+  background: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  padding: 18px 20px;
+  transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.the h2 {
+  color: var(--nhan);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.the p {
+  font-size: 15px;
+  color: var(--chu);
+  transition: color 0.3s ease;
+}
+
+.the code {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.95em;
+}
+
+/* Dòng trạng thái cuối trang */
+.trang-thai {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+  color: var(--chu);
+  transition: color 0.3s ease;
+}
