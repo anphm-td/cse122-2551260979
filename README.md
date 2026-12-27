@@ -29,6 +29,7 @@ Repository lưu trữ các bài thực hành môn **CSE122 — Thiết kế Web*
 | `ex27/` | Danh lam thắng cảnh — Card, Dialog & Accordion | HTML5, CSS3, Bootstrap 6 |
 | `ex28/` | Khám phá điểm đến — Carousel & Tabs | HTML5, CSS3, Bootstrap 6 |
 | `ex29/` | Bảng dữ liệu sinh viên & Phân trang | HTML5, CSS3, Bootstrap 6 |
+| `ex30/` | Bảng điều khiển quản trị Admin Dashboard | HTML5, CSS3, Bootstrap 6 |
 
 ### Cấu trúc thư mục
 
@@ -60,6 +61,10 @@ cse122-2551260979/
 │       ├── 2-son-doong.jpg
 │       └── 3-thac-ban-gioc.jpg
 ├── ex29/
+│   ├── index.html
+│   └── css/
+│       └── style.css
+├── ex30/
 │   ├── index.html
 │   └── css/
 │       └── style.css
